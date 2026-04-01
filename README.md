@@ -1,4 +1,4 @@
-# 📊 Financial Dashboard
+# Financial Dashboard
 
 ## Overview
 
@@ -10,7 +10,7 @@ This project demonstrates practical applications of **data analysis, visualizati
 
 ---
 
-## 🚀 Features
+## Features
 
 ### 1. Overview Dashboard
 
@@ -54,7 +54,7 @@ This project demonstrates practical applications of **data analysis, visualizati
 
 ---
 
-## 📊 Project Purpose
+## Project Purpose
 
 This project was built to:
 
@@ -65,7 +65,7 @@ This project was built to:
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 ### Core Frameworks and Languages
 * Next.js
@@ -92,7 +92,7 @@ This project was built to:
 * PostCSS & AutoPrefixer
 * Node.js
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 financial-dashboard/
@@ -134,7 +134,7 @@ financial-dashboard/
 
 ---
 
-## 📈 Future Improvements
+## Future Improvements
 
 * Budget planning module
 * Predictive expense analysis using machine learning
@@ -142,12 +142,12 @@ financial-dashboard/
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions, suggestions, and improvements are welcome. Feel free to fork the repository and submit pull requests.
 
 ---
 
-## 📜 License
+## License
 
-This project is for educational and learning purposes as part of my data science journey.
+This project is for educational and learning purposes as part of my data science and web development journey.
